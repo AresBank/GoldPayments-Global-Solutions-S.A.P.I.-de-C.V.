@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of GoldPayments Dashboard",
+  "description": "A dashboard for the GoldPayments Fintech Ecosystem, showcasing its core financial management modules with a dark luxury aesthetic based on the Master Prompt.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
